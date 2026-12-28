@@ -1,3 +1,4 @@
+#! /usr/bin/env -S uv run --script
 #! /usr/bin/env python3
 """ Utility to handle ice cream recipes written using LibreOffice spreadsheets.
 
@@ -252,7 +253,7 @@ def resolve_settings(args: argparse.Namespace) -> AttrDict:
     if sheet_directory is None:
         sheet_directory = config.get("sheet_directory", config.get("directory"))
     if sheet_directory is None:
-        raise ValueError("A directory is required via CLI or config file")
+        raise ValueError("A sheet directory is required via CLI or config file")
 
     sheet_recursive = args.recursive or config.get(
         "sheet_recursive",
