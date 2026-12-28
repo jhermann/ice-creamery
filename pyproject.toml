@@ -1,0 +1,52 @@
+[project]
+name = "ice-creamery"
+version = "0.1.0"
+description = "A collection of tested and approved Ninja Creami recipes and tooling."
+authors = [
+    { name = "Jürgen Hermann", email = "jh@web.de" }
+]
+readme = "README.md"
+requires-python = ">=3.12"
+license = { file = "LICENSE" }
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Utilities",
+    "Operating System :: OS Independent"
+]
+dependencies = [
+    "appdirs>=1.4.4",
+    "attrdict3>=2.0.2",
+    "pick>=2.6.0",
+    "PyYAML>=6.0.3",
+    "requests>=2.31.0",
+]
+
+[dependency-groups]
+dev = [
+]
+notebooks = [
+    "ipykernel>=7.2.0",
+    "ipython>=8.39.0",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.10.8",
+    "odfpy>=1.4.1",
+    "pandas>=3.0.3",
+    "pip>=26.1.1",
+    "plotly-express>=0.4.1",
+    "plotly>=6.7.0",
+    "tqdm>=4.67.3",
+    "xlsxwriter>=3.2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/jhermann/ice-creamery"
+Documentation = "https://jhermann.github.io/ice-creamery"
+Repository = "https://github.com/jhermann/ice-creamery"
+
+[tool.hatch.build.targets.wheel]
+packages = ["scripts"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
