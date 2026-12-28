@@ -36,6 +36,8 @@ jobs:
           restore-keys: |
             mkdocs-material-
 
-      - run: pip install -r./requirements.txt
+      - run: "sudo apt-get update && sudo apt-get install libjpeg-dev zlib1g-dev"
+      - run: python3 -m pip install --upgrade pip
+      - run: python3 -m pip install -r./requirements.txt
       - run: bash linkdocs.sh
       - run: mkdocs gh-deploy --config-file mkdocs.yml --force --use-directory-urls
