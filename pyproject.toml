@@ -18,12 +18,13 @@ dependencies = [
     "appdirs>=1.4.4",
     "attrdict3>=2.0.2",
     "pick>=2.6.0",
-    "PyYAML>=6.0.3",
-    "requests>=2.31.0",
+    "PyYAML>=6.0.5",
+    "requests>=2.34.2",
 ]
 
 [dependency-groups]
 dev = [
+    "pip-upgrader>=2.4.13",
 ]
 notebooks = [
     "ipykernel>=7.2.0",
